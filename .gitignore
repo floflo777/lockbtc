@@ -1,0 +1,17 @@
+node_modules
+dist
+*.log
+*.local
+.env
+
+# Editor
+.vscode
+.idea
+.DS_Store
+*.sw?
+
+# Hardhat
+cache_hardhat
+artifacts
+coverage
+typechain-types
